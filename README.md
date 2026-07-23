@@ -5,140 +5,229 @@ Management Information Systems Graduate
 </h3>
 
 <p align="center">
-Software Development • Artificial Intelligence • Cyber Security • Database Systems • IT Project Management
+Software Developer • Artificial Intelligence • Cyber Security • Database Systems • IT Project Management
+</p>
+
+<p align="center">
+Passionate about building modern software solutions, AI-powered applications and continuously improving in software engineering, cyber security and information technologies.
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 🚀 About Me
 
-🎓 Management Information Systems Graduate
-
-💻 Passionate about Software Development and Backend Technologies
-
-🤖 Interested in Artificial Intelligence and AI-powered applications
-
-🔐 Interested in Cyber Security, Networking and Information Technologies
-
-📊 Interested in Database Systems, Business Analysis and IT Project Management
-
-🌱 Currently improving myself in Java, Spring Boot, React and Full Stack Development
+- 🎓 Management Information Systems Graduate
+- 💻 Passionate about Software Development and Backend Technologies
+- 🤖 Interested in Artificial Intelligence and AI-powered Applications
+- 🔐 Interested in Cyber Security, Networking and Information Security
+- 📊 Interested in Database Systems, Business Analysis and Digital Transformation
+- 📋 Interested in IT Project Management and Software Development Life Cycle
+- 🌱 Currently improving myself in Java, Spring Boot, React and Full Stack Development
+- 📚 Always learning new technologies and building practical projects
 
 ---
 
-## 🚀 Featured Projects
+# 💻 Languages
 
-### 🤖 AI Compare Platform
+<p align="left">
 
-A full-stack web application developed using **React, Spring Boot and MySQL** that compares responses from multiple AI models.
+<img src="https://skillicons.dev/icons?i=java" />
+<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=javascript" />
+<img src="https://skillicons.dev/icons?i=html" />
+<img src="https://skillicons.dev/icons?i=css" />
+
+</p>
+
+---
+
+# ⚙️ Backend Technologies
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=spring" />
+<img src="https://skillicons.dev/icons?i=maven" />
+
+</p>
+
+- REST API Development
+- Session Management
+- Authentication
+- API Integration
+
+---
+
+# 🎨 Frontend Technologies
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=react" />
+<img src="https://skillicons.dev/icons?i=vite" />
+
+</p>
+
+---
+
+# 🗄️ Database Technologies
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+</p>
+
+- Microsoft SQL Server
+- Database Design
+- SQL
+- Relational Databases
+
+---
+
+# 🔐 Cyber Security & Networking
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=linux" />
+
+</p>
+
+- Kali Linux
+- Cisco Packet Tracer
+- Oracle VirtualBox
+- Network Fundamentals
+- Information Security
+
+---
+
+# 🛠 Development Tools
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=git" />
+<img src="https://skillicons.dev/icons?i=github" />
+<img src="https://skillicons.dev/icons?i=vscode" />
+<img src="https://skillicons.dev/icons?i=idea" />
+<img src="https://skillicons.dev/icons?i=postman" />
+
+</p>
+
+- IntelliJ IDEA
+- Visual Studio Code
+- Git
+- GitHub
+- Postman
+
+---
+
+# 🎨 Design & Productivity
+
+- Canva
+- Microsoft Office
+
+---
+
+# 🚀 Featured Projects
+
+## 🤖 AI Compare
+
+A Full Stack AI Comparison Platform developed using **React, Spring Boot and MySQL**.
 
 ### Features
 
 - Multi AI Comparison
-- Session Management
+- Chat Sessions
 - Chat History
-- REST API Integration
-- Database Support
-- Modern Responsive Interface
+- Database Integration
+- REST API
+- Modern UI
+- AI Memory
+- Responsive Design
 
 ---
 
-### 🌰 Digital Hazelnut Trading Platform *(In Progress)*
+## 🌰 Digital Hazelnut Trading & Field Operations Platform *(Currently Developing)*
 
-A web platform developed with **Spring Boot, React and MySQL** for digitalizing hazelnut trading and field operations.
+A digital platform developed with **Spring Boot, React and MySQL**.
 
 ### Features
 
 - Hazelnut Price Tracking
 - Trader Management
-- Worker Job Advertisements
+- Worker Advertisements
 - Role Based Authorization
-- Equipment & Field Operations
-- Ongoing Development
+- Field Operations
+- Patoz Management
+- Application System
 
 ---
 
-## 🛠 Tech Stack
+# 📖 Currently Learning
 
-### Languages
-
-- Java
-- Python
-- HTML
-- CSS
-- JavaScript
-
-### Backend
-
-- Spring Boot
-- REST API
-- Maven
-
-### Frontend
-
-- React
-- Vite
-
-### Database
-
-- MySQL
-- Microsoft SQL Server
-
-### Cyber Security
-
-- Kali Linux
-- Networking
-- Cisco Packet Tracer
-
-### Tools
-
-- Git
-- GitHub
-- IntelliJ IDEA
-- Visual Studio Code
-- Postman
-- Microsoft Office
+- Spring Security
+- Docker
+- CI/CD
+- Microservices
+- Cloud Technologies
+- Secure Software Development
 
 ---
 
-## 📚 Areas of Interest
+# 📈 GitHub Statistics
 
-- Software Development
-- Artificial Intelligence
-- Cyber Security
-- Database Systems
-- Backend Development
-- Full Stack Development
-- Business Analysis
-- IT Project Management
-- Digital Transformation
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=eneszngn&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eneszngn&layout=compact&theme=github_dark&hide_border=true"/>
+
+</p>
 
 ---
 
-## 📈 GitHub Goals
+# 🔥 GitHub Streak
 
-- Build high-quality software projects
-- Improve Java & Spring Boot expertise
-- Develop AI-powered applications
-- Expand Cyber Security knowledge
-- Contribute to open-source projects
+<p align="center">
 
----
+<img src="https://streak-stats.demolab.com?user=eneszngn&theme=github-dark-blue&hide_border=true"/>
 
-## 📫 Connect With Me
-
-💼 LinkedIn
-
-https://www.linkedin.com/in/enes-zengin-14b91a275/
-
-✍️ Medium
-
-https://medium.com/@eneszngn
-
-📧 Email
-
-eneszengin6129@gmail.com
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile.
+# 📊 Activity Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=eneszngn&theme=github-compact"/>
+
+</p>
+
+---
+
+# 🏆 Certifications
+
+- BTK Akademi
+- Udemy
+- Coderspace
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/enes-zengin-14b91a275/">LinkedIn</a>
+
+<a href="https://medium.com/@eneszngn">Medium</a>
+
+📧 eneszengin6129@gmail.com
+
+</p>
+
+---
+
+<h3 align="center">
+
+"Continuous learning, building and improving every day."
+
+</h3>
